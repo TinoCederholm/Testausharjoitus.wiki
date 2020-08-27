@@ -37,3 +37,5 @@ Testausaineistot: `C:\Users\TinoTesti\Postman`
 # Dokumentoinnin apuvälineet
 
 Kuvaruutukaappausten ottamiseen käytetään ShareX-ohjelmaa.
+
+Problem Step Recorder (PSR) soveltuu myös vikatilanteiden dokumentoinnissa
