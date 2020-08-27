@@ -19,4 +19,7 @@ Verkon IP-Osoitteen vaihtamiseen tarvitaan pääkäyttöoikeudet. Painamalla `Ed
 
 ![Kuvassa näkyy VMWaren Verkkoasetukset](https://github.com/TinoCederholm/Testausharjoitus/blob/master/Docs/Pictures/Verkkoasetukset.png)
 
+## Käyttöjärjestelmä
+Käyttöjärjestelmänä on Microsoft Windows 10 PRO 64 Bit käännös 2004.
+
 
