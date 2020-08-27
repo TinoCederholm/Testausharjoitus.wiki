@@ -15,4 +15,8 @@ Testauksessa tarvittavat palvelimet käyttävät osoitesarjaan `192.168.196.0/24
 
 ![Kuvassa näkyy VMWaren Network Editori](https://github.com/TinoCederholm/Testausharjoitus/blob/master/Docs/Pictures/VirtualNetworkEditor.png)
 
+Verkon IP-Osoitteen vaihtamiseen tarvitaan pääkäyttöoikeudet. Painamalla `Edit/Virtual Network Editor/ Change settings -painiketta ikkunaan lisätään osa, jossa osoitesarja ja maski voidaan vaihtaa.
+
+![Kuvassa näkyy VMWaren Verkkoasetukset](https://github.com/TinoCederholm/Testausharjoitus/blob/master/Docs/Pictures/Verkkoasetukset.png)
+
 
